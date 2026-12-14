@@ -1,0 +1,5 @@
+{
+  "listen_addr": "127.0.0.1:9001",
+  "capacity": 4,
+  "workload_binary": "./cluster"
+}

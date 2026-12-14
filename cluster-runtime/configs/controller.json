@@ -1,0 +1,9 @@
+{
+  "listen_addr": "127.0.0.1:8080",
+  "agents": [
+    "http://127.0.0.1:9001",
+    "http://127.0.0.1:9002"
+  ],
+  "default_replicas": 2,
+  "reconcile_interval_seconds": 2
+}

@@ -1,0 +1,18 @@
+[Unit]
+Description=Cluster runtime agent
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=cluster
+Group=cluster
+WorkingDirectory=/opt/cluster-runtime
+EnvironmentFile=/etc/cluster-runtime.env
+ExecStart=/opt/cluster-runtime/cluster agent
+Restart=always
+RestartSec=2
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
